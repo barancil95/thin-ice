@@ -14,7 +14,7 @@ public class H2 implements Heuristic {
         int mobility = first-second;
         int center = centerDist(board.getPosition(ai.opponent())) - centerDist(board.getPosition(ai));
 
-        return Double.valueOf(1*mobility + 3*center);
+        return Double.valueOf(1*mobility + 1.5*center);
     }
 
     private int centerDist(Square s) {
